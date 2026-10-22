@@ -1,0 +1,60 @@
+<sdf version="1.9"><world name="mujoco_uav_delta">
+  <physics name="dart_pgs" type="dart"><max_step_size>0.0005</max_step_size><real_time_factor>1</real_time_factor><real_time_update_rate>2000</real_time_update_rate><dart><solver><solver_type>pgs</solver_type></solver></dart></physics>
+  <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+  <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+  <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+  <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+  <!-- A GUI grid is not physical geometry.  Keep an explicit static plane in
+       the formal world so the airborne model receives real DART contacts. -->
+  <model name="ground">
+    <static>true</static>
+    <link name="ground_link">
+      <pose>0 0 0 0 0 0</pose>
+      <collision name="ground_collision">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>100 100</size>
+          </plane>
+        </geometry>
+        <surface>
+          <friction>
+            <ode><mu>1.0</mu><mu2>1.0</mu2></ode>
+          </friction>
+          <contact>
+            <collide_bitmask>65535</collide_bitmask>
+          </contact>
+        </surface>
+      </collision>
+      <visual name="ground_visual">
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>100 100</size>
+          </plane>
+        </geometry>
+        <material>
+          <ambient>0.55 0.55 0.55 1</ambient>
+          <diffuse>0.65 0.65 0.65 1</diffuse>
+          <specular>0.05 0.05 0.05 1</specular>
+        </material>
+      </visual>
+      <sensor name="ground_contact_sensor" type="contact">
+        <contact>
+          <collision>ground_collision</collision>
+          <topic>/mujoco_uav_delta/ground_contacts</topic>
+        </contact>
+        <always_on>true</always_on>
+        <update_rate>500</update_rate>
+      </sensor>
+    </link>
+  </model>
+  <!-- Initial include is intentional: PX4 attaches to this instance. -->
+  <include>
+    <name>mujoco_uav_delta</name>
+    <uri>model://mujoco_uav_delta</uri>
+    <pose>0 0 2.0 0 0 0</pose>
+  </include>
+</world></sdf>
