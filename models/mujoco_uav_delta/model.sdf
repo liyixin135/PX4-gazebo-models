@@ -3980,7 +3980,7 @@
   <joint name="delta_elbow_2_hinge" type="revolute">
    <parent>delta_elbow_2_mount</parent>
    <child>delta_elbow_2</child>
-   <pose relative_to="__model__">0.0745 0.0 0 0 0 0</pose>
+   <pose relative_to="delta_elbow_2_mount">0.0745 0.0 0 0 0 0</pose>
    <axis>
     <xyz>0 -1 0</xyz>
     <limit>
@@ -4010,7 +4010,7 @@
   <joint name="delta_elbow_1_hinge" type="revolute">
    <parent>delta_elbow_1_mount</parent>
    <child>delta_elbow_1</child>
-   <pose relative_to="__model__">0.0745 0.0 0 0 0 0</pose>
+   <pose relative_to="delta_elbow_1_mount">0.0745 0.0 0 0 0 0</pose>
    <axis>
     <xyz>0 -1 0</xyz>
     <limit>
@@ -4035,7 +4035,7 @@
   <joint name="delta_elbow_3_hinge" type="revolute">
    <parent>delta_base</parent>
    <child>delta_elbow_3</child>
-   <pose relative_to="__model__">0.0745 0.0 0 0 0 0</pose>
+   <pose relative_to="delta_base">0.0745 0.0 0 0 0 0</pose>
    <axis>
     <xyz>0 -1 0</xyz>
     <limit>
