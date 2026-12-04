@@ -3913,10 +3913,9 @@
     </surface>
    </collision>
    <collision name="delta_end_balljoint_1_collision">
+    <pose>-0.0148 0.0609 0 0 0 0</pose>
     <geometry>
-     <mesh>
-      <uri>model://mujoco_uav_delta/meshes/Delta_Manipulator - Delta_End_platform-1 Delta_balljoint-1.STL</uri>
-     </mesh>
+     <sphere><radius>0.006</radius></sphere>
     </geometry>
     <surface>
      <contact>
@@ -3925,10 +3924,9 @@
     </surface>
    </collision>
    <collision name="delta_end_balljoint_2_collision">
+    <pose>-0.0148 -0.0085 0 0 0 0</pose>
     <geometry>
-     <mesh>
-      <uri>model://mujoco_uav_delta/meshes/Delta_Manipulator - Delta_End_platform-1 Delta_balljoint-2.STL</uri>
-     </mesh>
+     <sphere><radius>0.006</radius></sphere>
     </geometry>
     <surface>
      <contact>
@@ -3937,10 +3935,9 @@
     </surface>
    </collision>
    <collision name="delta_end_balljoint_3_collision">
+    <pose>0 0.0524 0 0 0 0</pose>
     <geometry>
-     <mesh>
-      <uri>model://mujoco_uav_delta/meshes/Delta_Manipulator - Delta_End_platform-1 Delta_balljoint-3.STL</uri>
-     </mesh>
+     <sphere><radius>0.006</radius></sphere>
     </geometry>
     <surface>
      <contact>
@@ -3949,10 +3946,9 @@
     </surface>
    </collision>
    <collision name="delta_end_balljoint_4_collision">
+    <pose>-0.0601 0.0347 0 0 0 0</pose>
     <geometry>
-     <mesh>
-      <uri>model://mujoco_uav_delta/meshes/Delta_Manipulator - Delta_End_platform-1 Delta_balljoint-4.STL</uri>
-     </mesh>
+     <sphere><radius>0.006</radius></sphere>
     </geometry>
     <surface>
      <contact>
@@ -3961,10 +3957,9 @@
     </surface>
    </collision>
    <collision name="delta_end_balljoint_5_collision">
+    <pose>-0.0601 0.0177 0 0 0 0</pose>
     <geometry>
-     <mesh>
-      <uri>model://mujoco_uav_delta/meshes/Delta_Manipulator - Delta_End_platform-1 Delta_balljoint-5.STL</uri>
-     </mesh>
+     <sphere><radius>0.006</radius></sphere>
     </geometry>
     <surface>
      <contact>
@@ -3973,10 +3968,9 @@
     </surface>
    </collision>
    <collision name="delta_end_balljoint_6_collision">
+    <pose>0 0 0 0 0 0</pose>
     <geometry>
-     <mesh>
-      <uri>model://mujoco_uav_delta/meshes/Delta_Manipulator - Delta_End_platform-1 Delta_balljoint-6.STL</uri>
-     </mesh>
+     <sphere><radius>0.006</radius></sphere>
     </geometry>
     <surface>
      <contact>

@@ -1,5 +1,5 @@
 <sdf version="1.9"><world name="mujoco_uav_delta">
-  <physics name="dart_pgs" type="dart"><max_step_size>0.001</max_step_size><real_time_factor>1</real_time_factor><real_time_update_rate>2000</real_time_update_rate><dart><solver><solver_type>dantzig</solver_type></solver></dart></physics>
+  <physics name="dart_pgs" type="dart"><max_step_size>0.002</max_step_size><real_time_factor>1</real_time_factor><real_time_update_rate>2000</real_time_update_rate><dart><solver><solver_type>dantzig</solver_type></solver></dart></physics>
   <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
   <atmosphere type="adiabatic"/>
   <scene>
